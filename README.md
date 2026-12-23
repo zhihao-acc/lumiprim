@@ -6,7 +6,7 @@ LumiPrim predicts how different flight paths will change the view of a moving su
 
 ## Demonstrations
 
-We use simulated downhill skiing to study how camera motion affects visibility and framing. Snow provides a relatively uniform background, while sharp turns, uneven terrain and trees make it difficult to keep the skier in view. We can replay the same descent and vary only the drone’s motion. We also test LumiPrim on a quadrotor following an e-bike rider on campus.
+We use simulated skiing to study how camera motion affects visibility and framing. Snow provides a relatively uniform background, while sharp turns, uneven terrain and a variety of static obstacles make it difficult to keep the skier in view. In simulation, we can hold the skier’s motion fixed while varying the drone’s flight path. We also evaluate high-speed following on a campus course with an e-bike rider.
 
 | Outdoor flight | Simulation |
 | :---: | :---: |
